@@ -1,0 +1,4 @@
+flightcontroller1-backups/*.zip
+*kicad_prl
+fp-info-cache
+fp-lib-table
